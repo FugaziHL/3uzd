@@ -9,4 +9,15 @@ using namespace std;
 struct menuItemType {
     string menuItem;   // Patiekalo pavadinimas
     double menuPrice;  // Patiekalo kaina
+
+    int main() {
+    vector<menuItemType> menuList;
+
+    getData(menuList);
+    showMenu(menuList);
+    printCheck(menuList);
+
+    cout << "\nSaskaita issaugota faile receipt.txt\n";
+    return 0;
+}
 };
